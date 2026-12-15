@@ -1,0 +1,25 @@
+# LangGraph practice
+
+Four small scripts for learning to build agents in Python with LangGraph and Claude, from simplest to a
+multi-agent supervisor.
+
+| File | What it teaches |
+|------|-----------------|
+| `level1_create_agent.py` | An agent and a tool, with `create_agent` |
+| `level2_state_graph.py` | The same loop built by hand: state, nodes, edges, a conditional edge |
+| `level3_memory.py` | Remembering a conversation with a checkpointer and a `thread_id` |
+| `level4_supervisor.py` | A supervisor that delegates to specialist agents, with streaming |
+| `level5_structured_output.py` | Typed answers (Pydantic) instead of free text, from one call and from an agent |
+| `level6_review_loop.py` | Your own state, and a write → review → rewrite loop with a limit on tries |
+| `level7_human_in_the_loop.py` | Pausing with `interrupt()` to ask you, then resuming with `Command(resume=...)` |
+
+## Run
+
+Set your Anthropic API key in your shell (never in a file you commit), then run a level:
+
+```bash
+export ANTHROPIC_API_KEY=...
+uv run level1_create_agent.py
+```
+
+Each file ends with "Try next" ideas. To use another model, change `MODEL` at the top of a file.
