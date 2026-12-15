@@ -12,6 +12,7 @@ multi-agent supervisor.
 | `level5_structured_output.py` | Typed answers (Pydantic) instead of free text, from one call and from an agent |
 | `level6_review_loop.py` | Your own state, and a write → review → rewrite loop with a limit on tries |
 | `level7_human_in_the_loop.py` | Pausing with `interrupt()` to ask you, then resuming with `Command(resume=...)` |
+| `level8_parallel_send.py` | Fanning out with `Send` to check several pages at once, then merging the results with a reducer |
 
 ## Run
 
