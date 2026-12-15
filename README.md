@@ -24,3 +24,11 @@ uv run level1_create_agent.py
 ```
 
 Each file ends with "Try next" ideas. To use another model, change `MODEL` at the top of a file.
+
+## Coming next
+
+- **Level 9: a real tool.** Fetch a web page with `httpx`, with timeouts and a size cap on what goes back to
+  the model, in place of Level 8's `fake_fetch`. Its error handling must catch `httpx`'s own errors
+  (`httpx.HTTPError`, timeouts), which aren't `ConnectionError`. To decide first: `httpx` is installed only
+  because `langchain-core` needs it. Rely on that, or list it in `pyproject.toml`?
+- **Level 10: testing graphs without an API key,** with fake models and pytest (not installed yet).
