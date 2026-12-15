@@ -1,7 +1,7 @@
 # LangGraph practice
 
-Four small scripts for learning to build agents in Python with LangGraph and Claude, from simplest to a
-multi-agent supervisor.
+Small scripts for learning to build agents in Python with LangGraph and Claude, one idea per level, from
+a single agent to multi-agent graphs that loop, pause for you and fan out in parallel.
 
 | File | What it teaches |
 |------|-----------------|
